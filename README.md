@@ -1,6 +1,6 @@
 # Autonomous Mobile Robot Path Planning and Collision Avoidance Simulation
 
-A simulated quadcopter flies from start to goal while avoiding stationary and moving obstacles. The project starts from an ideal 2D world and is made more realistic step by step, ending with a 3D quadrotor that relies on noisy GPS, IMU and LiDAR measurements. Due to the size of the project, this was a great opportunity to use AI-assisted development.
+A simulated quadcopter flies from start to goal while avoiding stationary and moving obstacles. The project starts from an ideal 2D world and is made more realistic step by step, ending with a 3D quadrotor that relies on noisy GPS, IMU and LiDAR measurements. Due to the size of the project, this was a great opportunity to apply AI-assisted development.
 
 https://github.com/user-attachments/assets/eae25b12-06f1-4025-b705-18b170187247
 
