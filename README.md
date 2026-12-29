@@ -4,11 +4,11 @@ A simulated quadcopter flies from start to goal while avoiding stationary and mo
 
 https://github.com/user-attachments/assets/eae25b12-06f1-4025-b705-18b170187247
 
-*Red balls are the true obstacles, and the rings show where the copter thinks they are.*
+*Red balls are the true obstacles, and the rings show where the robot thinks they are.*
 
 ## How it works
 
-**path planner → controller → collision avoidance → drone**
+**path planner → controller → collision avoidance → robot**
 
 - **Path planning:** RRT* and A*, with a straight line to the goal as a baseline
 - **Control:** PID, LQR and MPC
