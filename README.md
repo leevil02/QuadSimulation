@@ -21,7 +21,7 @@ https://github.com/user-attachments/assets/eae25b12-06f1-4025-b705-18b170187247
 
 **The safety filter alone gets stuck behind larger obstacles.** RRT* and A* find a way around, with paths of almost equal length. In 2D, A* plans in about 0.05 s and RRT* in 0.2–0.4 s.
 
-![Straight line, RRT* and A* in a U-shaped trap](images/planner_comparison.png)
+![Straight line, RRT* and A* in a U-shaped trap](results/planner_comparison.png)
 
 **Planning alone is not enough with moving obstacles.** Out of 30 flights in each scene (2D, ideal conditions):
 
@@ -33,9 +33,9 @@ https://github.com/user-attachments/assets/eae25b12-06f1-4025-b705-18b170187247
 
 **It also works with noisy sensors.** The quadrotor reached the goal without collisions in all 230 test flights in 2D and 3D, using A*, LQR and the CBF. The EKF position error was about 0.1 m.
 
-![What the drone knows about the obstacles from LiDAR](images/lidar_perception.png)
+![What the drone knows about the obstacles from LiDAR](results/lidar_perception.png)
 
-![3D flights through a window and between moving balls](images/flights_3d.png)
+![3D flights through a window and between moving balls](results/flights_3d.png)
 
 **Safety is not guaranteed.** When several balls close in from different sides, there may be no safe acceleration left. This caused 1 collision in 200 extra flights with exact information. Wind and delays are not simulated yet.
 
@@ -45,6 +45,7 @@ The full report is in [report.pdf](report.pdf).
 
 ```
 pip install numpy scipy matplotlib pillow opencv-python
+cd QuadSimulation
 python main.py                   # safety filter off and on
 python compare_planners.py       # straight line, RRT* and A*
 python animate.py                # 2D animation
